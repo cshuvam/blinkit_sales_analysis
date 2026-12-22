@@ -2,8 +2,8 @@
 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 [![Blinkit](https://img.shields.io/badge/Blinkit-FFD700?style=for-the-badge&logo=blinkit&logoColor=black)](https://www.blinkit.com/)
-[![Dashboard](https://img.shields.io/badge/Dashboard-34A853?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/Blinkit_Analysis_Dashboard.xlsx)
-[![Dataset](https://img.shields.io/badge/Dataset-00BFA6?style=for-the-badge&logo=googlesheets&logoColor=white)](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/data/Blinkit_Grocery_Source_Data.xlsx)
+[![Dashboard](https://img.shields.io/badge/Dashboard-34A853?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/Blinkit_Analysis_Dashboard.xlsx)
+[![Dataset](https://img.shields.io/badge/Dataset-00BFA6?style=for-the-badge&logo=googlesheets&logoColor=white)](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/data/Blinkit_Grocery_Source_Data.xlsx)
 
 This project is an Excel dashboard I put together to look at how [Blinkit](https://blinkit.com/) is doing with sales, how happy customers are, and where they're selling stuff. It uses some key numbers (KPIs) and cool charts to help us understand what's working well and where things could be better.
 
@@ -78,7 +78,7 @@ I included several interactive charts in the dashboard so we can dive deeper int
 
 ## Data Source & Preparation
 
-I used a [**Blinkit_Grocery_Source_Data.xlsx**](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/data/Blinkit_Grocery_Source_Data.xlsx) dataset with about 8,500 rows and 12 columns, where each row is a single item sale. The data included things like:
+I used a [**Blinkit_Grocery_Source_Data.xlsx**](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/data/Blinkit_Grocery_Source_Data.xlsx) dataset with about 8,500 rows and 12 columns, where each row is a single item sale. The data included things like:
 
 *   `Item_Fat_Content`: If the product was "Low Fat" or "Regular."
 *   `Item_Identifier`: A unique code for each item.
@@ -115,7 +115,7 @@ Before I could analyze anything, I had to clean up the data a bit:
 
 ## Usage
 
-1.  **Get the Excel file**: You'll find the [**Blinkit_Analysis_Dashboard.xlsx**](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/Blinkit_Analysis_Dashboard.xlsx) file right here in this project.
+1.  **Get the Excel file**: You'll find the [**Blinkit_Analysis_Dashboard.xlsx**](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/Blinkit_Analysis_Dashboard.xlsx) file right here in this project.
 2.  **Open it up**: Make sure you're using Excel 2019 or a newer version so everything works perfectly.
 3.  **Start exploring!**: Click around on the filters and buttons to discover interesting things about Blinkit's sales.
 
@@ -127,7 +127,7 @@ Before I could analyze anything, I had to clean up the data a bit:
 
 The dashboard looks clean and is easy to use, with a yellow and green color scheme that matches Blinkit's brand. At the top, you'll see the main numbers: Total Sales ($1.20M), Average Sales ($141), Number of Items (8523), and Average Rating (4.0).
 
-![Overall Dashboard View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/dashboard.jpg)
+![Overall Dashboard View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/dashboard.jpg)
 
 Here's what the main charts show:
 *   **Fat Content**: A donut chart shows that items with "Regular" fat content sell a lot more ($776.32K) than "Low Fat" items ($425.36K).
@@ -151,7 +151,7 @@ Here's what the main charts show:
     *   Stores in Tier 3 locations have the highest sales ($164.38K) for high-sized outlets.
     *   "Supermarket Type1" is the main type of high-sized outlet, bringing in $216.42K in total sales.
 
-![Outlet Size - High Filtered View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/outlet_high.jpg)
+![Outlet Size - High Filtered View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/outlet_high.jpg)
 
 ---
 
@@ -166,7 +166,7 @@ Here's what the main charts show:
     *   Tier 3 cities ($299.37K) are where medium-sized outlets perform best.
     *   "Supermarket Type1" ($208.53K) is the most common and highest-selling type of medium outlet.
 
-![Outlet Size - Medium Filtered View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/outlet_medium.jpg)
+![Outlet Size - Medium Filtered View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/outlet_medium.jpg)
 
 ---
 
@@ -181,7 +181,7 @@ Here's what the main charts show:
     *   Tier 2 ($230.49K) and Tier 1 ($205.92K) cities are the main locations for small-sized outlets.
     *   "Supermarket Type1" ($361.60K) is the primary outlet type for small stores.
 
-![Outlet Size - Small Filtered View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/outlet_small.jpg)
+![Outlet Size - Small Filtered View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/outlet_small.jpg)
 
 ---
 
@@ -196,7 +196,7 @@ Here's what the main charts show:
     *   "Medium" sized outlets are the biggest contributors (63%) to sales in Tier 1 locations.
     *   "Supermarket Type1" ($181.18K) is the leading outlet type in Tier 1 cities.
 
-![Outlet Location - Tier 1 Filtered View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/tier1.jpg)
+![Outlet Location - Tier 1 Filtered View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/tier1.jpg)
 
 ---
 
@@ -211,7 +211,7 @@ Here's what the main charts show:
     *   "High" sized outlets are the biggest contributors (59%) to sales in Tier 2 locations.
     *   "Supermarket Type1" ($393.15K) is the dominant outlet type in Tier 2 cities.
 
-![Outlet Location - Tier 2 Filtered View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/tier2.jpg)
+![Outlet Location - Tier 2 Filtered View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/tier2.jpg)
 
 ---
 
@@ -226,7 +226,7 @@ Here's what the main charts show:
     *   "Medium" sized outlets are the biggest contributors (61%) to sales in Tier 3 locations.
     *   "Supermarket Type1" ($202.59K) is the leading outlet type in Tier 3 cities.
 
-![Outlet Location - Tier 3 Filtered View](https://github.com/cshuvam/Blinkit_Excel_Dashboard/blob/main/assets/dashboard_images/tier3.jpg)
+![Outlet Location - Tier 3 Filtered View](https://github.com/cshuvam/blinkit_sales_analysis/blob/main/assets/dashboard_images/tier3.jpg)
 
 ---
 
